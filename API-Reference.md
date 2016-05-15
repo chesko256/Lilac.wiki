@@ -17,7 +17,7 @@ Papyrus unit test syntax and test runner. Base script for creating and running L
 * [expectString](#Lilac_expectString)
 
 ### Functions
-#### <a name="Lilac_describe"></a>describe
+#### <a name="Lilac_describe"></a>`describe`
 
 Defines and executes a test suite.
 
@@ -40,7 +40,7 @@ Defines and executes a test suite.
     describe("A test suite", myTestSuite())
 
 ***
-#### <a name="Lilac_it"></a>it
+#### <a name="Lilac_it"></a>`it`
 
 Defines and executes a test case (spec).
 
@@ -63,7 +63,7 @@ Defines and executes a test case (spec).
     it("should do something", myTestCase())
 
 ***
-#### <a name="Lilac_beforeAll"></a>beforeAll
+#### <a name="Lilac_beforeAll"></a>`beforeAll`
 
 Override this function to run a block of code before any test case runs (including before any [beforeEach](#robo5)).
 
@@ -88,7 +88,7 @@ None
     endFunction
 
 ***
-#### <a name="Lilac_afterAll"></a>afterAll
+#### <a name="Lilac_afterAll"></a>`afterAll`
 
 Override this function to run a block of code after all test cases run (including after any [afterEach](#robo6)).
 
@@ -113,7 +113,7 @@ None
     endFunction
 
 ***
-#### <a name="Lilac_beforeEach"></a>beforeEach
+#### <a name="Lilac_beforeEach"></a>`beforeEach`
 
 Override this function to run a block of code before each test case.
 
@@ -137,7 +137,7 @@ None
     endFunction
 
 ***
-#### <a name="Lilac_afterEach"></a>afterEach
+#### <a name="Lilac_afterEach"></a>`afterEach`
 
 Override this function to run a block of code after each test case.
 
@@ -162,7 +162,7 @@ None
     endFunction
 
 ***
-#### <a name="Lilac_expectForm"></a>expectForm
+#### <a name="Lilac_expectForm"></a>`expectForm`
 
 Defines a new expectation, comparing actual and expected Forms.
 
@@ -201,7 +201,7 @@ Valid matchers for this expectation:
 -   beNone
 
 ***
-#### <a name="Lilac_expectRef"></a>expectRef
+#### <a name="Lilac_expectRef"></a>`expectRef`
 
 Defines a new expectation, comparing actual and expected ObjectReferences.
 
@@ -240,7 +240,7 @@ Valid matchers for this expectation:
 -   beNone
 
 ***
-#### <a name="Lilac_expectInt"></a>expectInt
+#### <a name="Lilac_expectInt"></a>`expectInt`
 
 Defines a new expectation, comparing actual and expected integers.
 
@@ -285,7 +285,7 @@ Valid matchers for this expectation:
 -   beFalsy
 
 ***
-#### <a name="Lilac_expectFloat"></a>expectFloat
+#### <a name="Lilac_expectFloat"></a>`expectFloat`
 
 Defines a new expectation, comparing actual and expected floats.
 
@@ -330,7 +330,7 @@ Valid matchers for this expectation:
 -   beFalsy
 
 ***
-#### <a name="Lilac_expectBool"></a>expectBool
+#### <a name="Lilac_expectBool"></a>`expectBool`
 
 Defines a new expectation, comparing actual and expected booleans.
 
@@ -367,7 +367,7 @@ Valid matchers for this expectation:
 -   beFalsy
 
 ***
-#### <a name="Lilac_expectString"></a>expectString
+#### <a name="Lilac_expectString"></a>`expectString`
 
 Defines a new expectation, comparing actual and expected strings.
 
