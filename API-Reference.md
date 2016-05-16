@@ -81,7 +81,7 @@ None
 
 **Examples**
 
-    ;Make sure the quest isn't running and is on stage 12 before every test.
+    ;Make sure the quest isn't running and is on stage 12 before any test runs.
     function beforeAll()
             TheQuest.Stop()
             TheQuest.SetStage(12)
@@ -106,7 +106,7 @@ None
 
 **Examples**
 
-    ;Make sure the quest isn't running and is on stage 12 after every test.
+    ;Make sure the quest isn't running and is on stage 12 after all tests are run.
     function afterAll()
             TheQuest.Stop()
             TheQuest.SetStage(12)
