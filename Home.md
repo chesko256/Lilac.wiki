@@ -4,6 +4,6 @@
 
 All of Lilac is contained in a single script file, **Lilac.psc**. There is no complex set-up or installation.
 
-Lilac requires SKSE 1.7.3+ to compile and run tests, but your mod can continue to not require SKSE if it didn't already; your users probably won't be running your tests.
+Lilac on Fallout 4 does not require any external dependencies.
 
-It is currently available for Skyrim, with Fallout 4 support coming soon.
+It is currently available for Skyrim and [Fallout 4](https://github.com/chesko256/LilacFO4).
