@@ -449,7 +449,7 @@ Defines a new expectation, comparing actual and expected strings.
 
 **Examples**
 
-    expectString("its a small world after all", to, contain, "world")
+    expectString("Preston", to, beEqualTo, "Preston")
 
 **Notes**
 
@@ -460,7 +460,5 @@ Valid matchers for this expectation:
 -   beTruthy
 
 -   beFalsy
-
--   contain
 
 
