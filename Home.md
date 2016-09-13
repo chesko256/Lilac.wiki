@@ -4,6 +4,6 @@
 
 All of Lilac is contained in a single script file, **Lilac.psc**. There is no complex set-up or installation.
 
-Lilac on Fallout 4 does not require any external dependencies.
+Lilac does not require any external dependencies.
 
 It is currently available for Skyrim and [Fallout 4](https://github.com/chesko256/LilacFO4).
